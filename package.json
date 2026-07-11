@@ -5,20 +5,26 @@
     "build": "turbo run build --filter=./packages/* --filter=@repo/api",
     "watch": "turbo watch build --filter=./packages/* --filter=@repo/api",
     "dev": "pnpm build && (turbo dev & pnpm watch)",
-    "infra": "docker compose  -f infra/docker-compose.yml up --build",
+    "infra": "docker compose -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infra/docker-compose.yml down",
     "migrate": "turbo run migrate --filter=@repo/api",
     "prepare": "husky",
     "precommit": "turbo run precommit --concurrency=1"
   },
   "devDependencies": {
-    "eslint": "9.17.0",
+    "eslint": "9.39.5",
     "husky": "9.1.7",
-    "prettier": "3.4.2",
-    "turbo": "2.4.1",
-    "typescript": "5.8.3"
+    "prettier": "3.9.5",
+    "turbo": "2.10.4",
+    "typescript": "5.9.3"
   },
   "packageManager": "pnpm@10.0.0",
   "engines": {
     "node": ">=20.13.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }

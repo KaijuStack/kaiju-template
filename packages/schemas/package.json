@@ -17,14 +17,14 @@
     "lint": "eslint --fix && tsc --noEmit && prettier . --ignore-path ../../.gitignore --write --log-level silent"
   },
   "dependencies": {
-    "tsup": "8.3.5",
-    "zod": "3.24.4"
+    "tsup": "8.5.1",
+    "zod": "4.4.3"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "lint-staged": "15.2.7",
-    "typescript": "5.8.3"
+    "lint-staged": "17.0.8",
+    "typescript": "5.9.3"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
