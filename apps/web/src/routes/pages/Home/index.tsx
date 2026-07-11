@@ -23,7 +23,7 @@ export function FilesPage() {
 
   const tableData = {
     head: ['Title'],
-    body: files?.results?.map((row) => [
+    body: files?.results?.map((row: { id: string; name: string }) => [
       <NavLink
         to={`/files/${row.id}`}
         key={row.id}
